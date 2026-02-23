@@ -1,0 +1,19 @@
+Environments
+
+.venv/
+venv/
+env/
+
+Datasets (Too large for GitHub)
+
+dataset/
+asl_alphabet_train/
+
+Python cache files
+
+pycache/
+*.pyc
+
+Optional: Ignore models if they exceed 100MB (Yours are ~18MB, so they are fine to upload)
+
+models/*.pth
