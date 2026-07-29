@@ -14,7 +14,7 @@ Setup Instructions:
 
 1. Clone the repository:
 
-git clone [https://github.com/dawangowda/asl-interpreter.git](https://github.com/dawangowda/asl-interpreter.git)
+Git clone [https://github.com/dawangowda/asl-interpreter.git](https://github.com/dawangowda/asl-interpreter.git)
 
 
 2. Create a virtual environment and install dependencies:
